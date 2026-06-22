@@ -3,13 +3,11 @@ import React, { createContext, useState, useEffect } from 'react';
 export const CartContext = createContext();
 
 export const CartProvider = ({ children }) => {
-  // Load from localStorage if it exists, otherwise start as empty array
   const [cart, setCart] = useState(() => {
     const savedCart = localStorage.getItem('lumiere-cart');
     return savedCart ? JSON.parse(savedCart) : [];
   });
 
-  // Save to localStorage every time the cart changes
   useEffect(() => {
     localStorage.setItem('lumiere-cart', JSON.stringify(cart));
   }, [cart]);

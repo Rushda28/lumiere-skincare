@@ -13,7 +13,6 @@ const Navbar = () => {
         <Link to="/" className="hover:text-stone-900 transition">Home</Link>
         <Link to="/shop" className="hover:text-stone-900 transition">Shop</Link>
         
-        {/* Clickable Cart Link */}
         <Link to="/cart" className="hover:text-stone-900 transition underline underline-offset-4">
           Cart ({cart.length})
         </Link>

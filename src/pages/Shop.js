@@ -20,7 +20,6 @@ const Shop = () => {
       <Sidebar />
       
       <main className="flex-1 p-16">
-        {/* The container for the grid */}
         <div className="flex justify-center">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-6xl">
             {filteredProducts.map((p) => (

@@ -5,7 +5,6 @@ import { Link } from 'react-router-dom';
 const Cart = () => {
   const { cart, removeFromCart } = useContext(CartContext);
 
-  // Calculate the total: Sum of (price * quantity) for all items
   const total = cart.reduce((acc, item) => acc + (Number(item.price) * item.quantity), 0);
 
   return (

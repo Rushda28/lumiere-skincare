@@ -1,7 +1,7 @@
 import React from 'react';
 import { useParams } from 'react-router-dom';
 import { products } from '../data/products';
-import Sidebar from '../components/Sidebar'; // Ensure your Sidebar is imported
+import Sidebar from '../components/Sidebar'; 
 
 const ProductDetail = () => {
   const { id } = useParams();
@@ -13,11 +13,9 @@ const ProductDetail = () => {
     <div className="flex min-h-screen bg-[#fcfaf7]">
       <Sidebar />
       
-      {/* Main container centered with a max width for balance */}
       <main className="flex-1 p-10 md:p-20">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-12">
           
-          {/* Left side: Image */}
           <div className="w-full md:w-1/2">
             <img 
               src={product.imageUrl} 
@@ -26,7 +24,6 @@ const ProductDetail = () => {
             />
           </div>
 
-          {/* Right side: Product Info */}
           <div className="w-full md:w-1/2 flex flex-col justify-center">
             <div className="max-w-md">
               <p className="text-stone-400 text-xs tracking-[0.2em] uppercase">

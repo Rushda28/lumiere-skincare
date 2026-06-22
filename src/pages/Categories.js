@@ -1,12 +1,11 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom'; // Add this
+import { useNavigate } from 'react-router-dom'; 
 import Sidebar from '../components/Sidebar';
 
 const Categories = () => {
-  const navigate = useNavigate(); // Add this
+  const navigate = useNavigate(); 
   const categories = ['Cleansers', 'Serums', 'Moisturizers', 'Treatments'];
 
-  // This function tells the app where to go
   const handleCategoryClick = (category) => {
     navigate(`/shop?category=${category}`); 
   };
@@ -20,7 +19,7 @@ const Categories = () => {
           {categories.map((cat) => (
             <div 
               key={cat} 
-              onClick={() => handleCategoryClick(cat)} // Add this
+              onClick={() => handleCategoryClick(cat)} 
               className="h-64 bg-stone-200 flex items-center justify-center hover:bg-stone-300 transition cursor-pointer"
             >
               <span className="font-serif text-2xl tracking-widest">{cat}</span>
