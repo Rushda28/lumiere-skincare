@@ -1,7 +1,5 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
-import ProductCard from './components/ProductCard';
-import { products } from './data/products';
 import { CartProvider } from './context/CartContext';
 import ProductDetail from './pages/ProductDetail';
 import Cart from './pages/Cart'; 
